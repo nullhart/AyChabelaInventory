@@ -1,0 +1,11 @@
+html, body, #app {
+  height: 100%;
+}
+
+.low-stock-row td {
+  background: rgba(255, 152, 0, 0.08) !important;
+}
+
+.v-data-table tbody tr {
+  cursor: pointer;
+}
